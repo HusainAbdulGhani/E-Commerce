@@ -11,6 +11,7 @@ Thumbs.db
 # Laravel
 laravel-api/vendor/
 laravel-api/.env
+laravel-api/.env.railway
 laravel-api/storage/logs/*.log
 laravel-api/.phpunit.result.cache
 laravel-api/bootstrap/cache/*.php
